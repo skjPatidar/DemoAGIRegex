@@ -1,0 +1,11 @@
+langchain
+speechrecognition
+pyaudio
+regex
+Pillow
+torch
+transformers
+diffusers
+opencv-python
+python-dotenv
+ollama
